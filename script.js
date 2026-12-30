@@ -22,14 +22,14 @@ if (menuToggle && navigation) {
 }
 
 const raceData = {
-  1: { number: "C1", category: "PMU Mali", name: "R1C1", time: "C1" },
-  2: { number: "C2", category: "PMU Mali", name: "R1C1", time: "C2" },
-  3: { number: "C3", category: "PMU Mali", name: "R1C3", time: "C3" },
-  4: { number: "C4", category: "PMU Mali", name: "R1C4", time: "C4" },
-  5: { number: "C5", category: "PMU Mali", name: "R1C5", time: "C5" },
-  6: { number: "C6", category: "PMU Mali", name: "R1C5", time: "C6" },
-  7: { number: "C7", category: "PMU Mali", name: "R1C7", time: "C7" },
-  8: { number: "C8", category: "PMU Mali", name: "R1C8", time: "C8" }
+  1: { number: "C1", category: "PMU Mali", name: "R1C1", time: "15:10" },
+  2: { number: "C2", category: "PMU Mali", name: "R1C2", time: "15:45" },
+  3: { number: "C3", category: "PMU Mali", name: "R1C3", time: "16:20" },
+  4: { number: "C4", category: "PMU Mali", name: "R1C4", time: "16:55" },
+  5: { number: "C5", category: "PMU Mali", name: "R1C5", time: "17:30" },
+  6: { number: "C6", category: "PMU Mali", name: "R1C6", time: "18:05" },
+  7: { number: "C7", category: "PMU Mali", name: "R1C7", time: "18:40" },
+  8: { number: "C8", category: "PMU Mali", name: "R1C8", time: "19:15" }
 };
 
 const raceTabs = document.querySelectorAll(".race-tab");
