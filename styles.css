@@ -295,7 +295,7 @@ h1 em,
 
 .race-tabs {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(8, 1fr);
   border: 1px solid #d7d4c8;
   border-bottom: 0;
 }
@@ -534,6 +534,55 @@ h1 em,
   letter-spacing: 0.11em;
 }
 
+.bet-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #d7d4c8;
+  background: #f4f1e6;
+}
+
+.bet-card {
+  display: flex;
+  min-height: 78px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-right: 1px solid #d7d4c8;
+  padding: 18px 24px;
+}
+
+.bet-card:last-child {
+  border-right: 0;
+}
+
+.bet-card-featured {
+  background: var(--forest);
+  color: #fff;
+}
+
+.bet-card-featured .bet-label {
+  color: #d8bc78;
+}
+
+.bet-card-featured strong {
+  color: var(--gold);
+}
+
+.bet-label {
+  color: #777f77;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+.bet-card strong {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
 .section-wrap {
   width: min(1120px, 86%);
   margin: 0 auto;
@@ -763,7 +812,7 @@ h1 em,
   }
 
   .race-tabs {
-    grid-template-columns: repeat(4, minmax(86px, 1fr));
+    grid-template-columns: repeat(8, minmax(86px, 1fr));
     overflow-x: auto;
   }
 
@@ -814,6 +863,20 @@ h1 em,
   .prediction-footer {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .bet-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bet-card {
+    min-height: 64px;
+    border-right: 0;
+    border-bottom: 1px solid #d7d4c8;
+  }
+
+  .bet-card:last-child {
+    border-bottom: 0;
   }
 
   .intro {
