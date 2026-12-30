@@ -253,6 +253,287 @@ h1 em,
   letter-spacing: 0.18em;
 }
 
+.predictions {
+  padding-top: 92px;
+  padding-bottom: 105px;
+}
+
+.predictions-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.predictions-heading h2 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 61px);
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.predictions-heading .eyebrow {
+  margin-bottom: 18px;
+}
+
+.meeting-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  padding-bottom: 4px;
+  color: var(--muted);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.meeting-meta strong {
+  color: var(--forest);
+  font-size: 12px;
+}
+
+.race-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid #d7d4c8;
+  border-bottom: 0;
+}
+
+.race-tab {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border: 0;
+  border-right: 1px solid #d7d4c8;
+  background: rgb(255 255 255 / 28%);
+  color: #777f77;
+  cursor: pointer;
+  padding: 0 20px;
+  font-family: inherit;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.race-tab:last-child {
+  border-right: 0;
+}
+
+.race-tab strong {
+  color: var(--forest);
+  font-family: Georgia, serif;
+  font-size: 15px;
+  letter-spacing: 0;
+}
+
+.race-tab.is-active {
+  background: var(--forest);
+  color: #d3dacd;
+}
+
+.race-tab.is-active strong {
+  color: var(--gold);
+}
+
+.race-panel {
+  border: 1px solid #d7d4c8;
+  background: #fbfaf5;
+}
+
+.race-overview {
+  display: flex;
+  min-height: 112px;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #d7d4c8;
+  padding: 20px 26px;
+}
+
+.race-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.race-number {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--forest);
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.race-title p {
+  margin: 0 0 6px;
+  color: #747b73;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+}
+
+.race-title h3 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.race-time {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.race-time span {
+  color: #858c84;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.race-time strong {
+  color: var(--forest);
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.pick-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr;
+}
+
+.pick-card {
+  min-height: 170px;
+  border-right: 1px solid #d7d4c8;
+  padding: 22px 24px;
+}
+
+.pick-card:last-child {
+  border-right: 0;
+}
+
+.pick-main {
+  background: linear-gradient(135deg, #f7f2df, #fbfaf5);
+}
+
+.pick-label {
+  margin-bottom: 21px;
+  color: #9a7a43;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+
+.horse-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.horse-number {
+  display: grid;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--forest);
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.horse-number.gold {
+  background: var(--gold);
+  color: var(--forest);
+}
+
+.horse-number.outline {
+  border: 1px solid #b4b8af;
+  background: transparent;
+  color: var(--forest);
+}
+
+.horse-info h4 {
+  margin: 0 0 5px;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.horse-info p {
+  margin: 0;
+  color: #81887f;
+  font-size: 10px;
+}
+
+.confidence {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  color: #858c84;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.confidence-bars {
+  display: flex;
+  gap: 4px;
+}
+
+.confidence-bars i {
+  width: 22px;
+  height: 3px;
+  background: var(--gold);
+}
+
+.confidence-bars i.off {
+  background: #d7d4c8;
+}
+
+.prediction-footer {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #d7d4c8;
+  padding: 12px 24px;
+}
+
+.prediction-footer p {
+  margin: 0;
+  color: #70786f;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.analysis-tag {
+  flex: 0 0 auto;
+  border: 1px solid #d8d1bd;
+  border-radius: 999px;
+  padding: 8px 10px;
+  color: #8a7449;
+  font-size: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+}
+
 .section-wrap {
   width: min(1120px, 86%);
   margin: 0 auto;
@@ -466,6 +747,73 @@ h1 em,
 
   .hero-index {
     bottom: 22px;
+  }
+
+  .predictions {
+    padding-top: 68px;
+    padding-bottom: 78px;
+  }
+
+  .predictions-heading {
+    align-items: flex-start;
+  }
+
+  .meeting-meta {
+    max-width: 130px;
+  }
+
+  .race-tabs {
+    grid-template-columns: repeat(4, minmax(86px, 1fr));
+    overflow-x: auto;
+  }
+
+  .race-tab {
+    min-width: 86px;
+    min-height: 62px;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8px 12px;
+  }
+
+  .race-overview {
+    align-items: flex-start;
+    padding: 18px;
+  }
+
+  .race-title {
+    gap: 12px;
+  }
+
+  .race-number {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+
+  .race-title h3 {
+    max-width: 220px;
+    font-size: 16px;
+  }
+
+  .pick-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pick-card,
+  .pick-card:last-child {
+    min-height: 128px;
+    border-right: 0;
+    border-bottom: 1px solid #d7d4c8;
+  }
+
+  .pick-card:last-child {
+    border-bottom: 0;
+  }
+
+  .prediction-footer {
+    align-items: flex-start;
+    flex-direction: column;
   }
 
   .intro {

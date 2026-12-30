@@ -21,6 +21,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="navigation" class="navigation" aria-label="Navigation principale">
+        <a href="#pronostics">Pronostics R1</a>
         <a href="#univers">Notre univers</a>
         <a href="#engagement">Notre engagement</a>
         <a class="nav-cta" href="#contact">Nous découvrir</a>
@@ -43,6 +44,96 @@
           <span class="art-caption">TERRE · PASSION · TURF</span>
         </div>
         <span class="hero-index" aria-hidden="true">01 / FARAFINA</span>
+      </section>
+
+      <section id="pronostics" class="predictions section-wrap">
+        <div class="predictions-heading">
+          <div>
+            <p class="eyebrow dark"><span></span> Programme du jour</p>
+            <h2>Pronostics R1</h2>
+          </div>
+          <div class="meeting-meta">
+            <span>Réunion 1</span>
+            <strong>30 décembre 2026</strong>
+          </div>
+        </div>
+
+        <div class="race-tabs" role="tablist" aria-label="Courses de la réunion 1">
+          <button class="race-tab is-active" type="button" role="tab" aria-selected="true" data-race="1">
+            <span>Course 1</span><strong>13:30</strong>
+          </button>
+          <button class="race-tab" type="button" role="tab" aria-selected="false" data-race="2">
+            <span>Course 2</span><strong>14:05</strong>
+          </button>
+          <button class="race-tab" type="button" role="tab" aria-selected="false" data-race="3">
+            <span>Course 3</span><strong>14:40</strong>
+          </button>
+          <button class="race-tab" type="button" role="tab" aria-selected="false" data-race="4">
+            <span>Course 4</span><strong>15:15</strong>
+          </button>
+        </div>
+
+        <article class="race-panel" aria-live="polite">
+          <div class="race-overview">
+            <div class="race-title">
+              <span class="race-number" id="race-number">C1</span>
+              <div>
+                <p id="race-category">Prix Farafina — Plat</p>
+                <h3 id="race-name">7 partants · 1 600 m · Bon</h3>
+              </div>
+            </div>
+            <div class="race-time">
+              <span>Départ</span>
+              <strong id="race-time">13:30</strong>
+            </div>
+          </div>
+
+          <div class="pick-grid">
+            <article class="pick-card pick-main">
+              <div class="pick-label">Notre favori</div>
+              <div class="horse-info">
+                <span class="horse-number" id="favorite-number">6</span>
+                <div>
+                  <h4 id="favorite-name">Sangoro</h4>
+                  <p id="favorite-details">J. Diallo · T. Coulibaly</p>
+                </div>
+              </div>
+              <div class="confidence">
+                <span>Confiance</span>
+                <div class="confidence-bars" aria-label="Confiance élevée">
+                  <i></i><i></i><i></i><i></i><i class="off"></i>
+                </div>
+              </div>
+            </article>
+
+            <article class="pick-card">
+              <div class="pick-label">Base solide</div>
+              <div class="horse-info">
+                <span class="horse-number gold" id="base-number">2</span>
+                <div>
+                  <h4 id="base-name">Baobab Star</h4>
+                  <p id="base-details">M. Sarr · Écurie W</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="pick-card">
+              <div class="pick-label">À surveiller</div>
+              <div class="horse-info">
+                <span class="horse-number outline" id="outsider-number">11</span>
+                <div>
+                  <h4 id="outsider-name">Teranga</h4>
+                  <p id="outsider-details">A. Koné · J. Bamba</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="prediction-footer">
+            <p id="race-comment">Cheval régulier, engagé en fin de corde avec un bon parcours attendu.</p>
+            <span class="analysis-tag">Analyse Farafina</span>
+          </div>
+        </article>
       </section>
 
       <section id="univers" class="intro section-wrap">
